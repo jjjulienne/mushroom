@@ -25,7 +25,6 @@
         '11175': 'https://i.postimg.cc/rmYM4C4J/11175.png',
         '11176': 'https://i.postimg.cc/C16S8H8H/11176.png',
         '11177': 'https://i.postimg.cc/pT1RjYjJ/11177.png',
-        '17969': 'https://i.postimg.cc/jqX84BVm/ZABA.png',
         '11170': 'https://i.postimg.cc/d1SwCmC8/11170.png',
 
     };
