@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Грибы | ПНТ
 // @namespace    http://tampermonkey.net/
-// @version      1.0
+// @version      1.1
 // @description  подстветка травящих грибов
 // @author       jj
 // @match        http*://*.catwar.net/cw3/
@@ -16,16 +16,16 @@
     'use strict';
 
     const replacements = {
-        '11169': 'https://i.postimg.cc/wvbgNcNL/11169.png',
-        '17970': 'https://i.postimg.cc/j2wK4w6J/17970.png',
-        '11171': 'https://i.postimg.cc/ydrsRXRm/11171.png',
-        '11172': 'https://i.postimg.cc/DwD0Vh0J/11172.png',
-        '11173': 'https://i.postimg.cc/vBSbnLn7/11173.png',
-        '11174': 'https://i.postimg.cc/fLgDdjdv/11174.png',
-        '11175': 'https://i.postimg.cc/rmYM4C4J/11175.png',
-        '11176': 'https://i.postimg.cc/C16S8H8H/11176.png',
-        '11177': 'https://i.postimg.cc/pT1RjYjJ/11177.png',
-        '11170': 'https://i.postimg.cc/d1SwCmC8/11170.png',
+        '11169': 'https://allwebs.ru/image/11169.UK9pQS',
+        '17970': 'https://allwebs.ru/image/17970.UK9UEl',
+        '11171': 'https://allwebs.ru/image/11171.UK9h5t',
+        '11172': 'https://allwebs.ru/image/11172.UK9YME',
+        '11173': 'https://allwebs.ru/image/11173.UK9u14',
+        '11174': 'https://allwebs.ru/image/11174.UK90to',
+        '11175': 'https://allwebs.ru/image/11175.UK9oz0',
+        '11176': 'https://allwebs.ru/image/11176.UK9n28',
+        '11177': 'https://allwebs.ru/image/11177.UK92if',
+        '11170': 'https://allwebs.ru/image/11170.UK9dYB',
 
     };
 
