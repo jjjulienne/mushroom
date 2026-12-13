@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Грибы | ПНТ
 // @namespace    http://tampermonkey.net/
-// @version      1.2
+// @version      1.3
 // @description  подстветка травящих грибов
 // @author       jj
 // @match        http*://*.catwar.net/cw3/
