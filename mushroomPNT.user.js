@@ -25,7 +25,7 @@
         '11175': 'https://allwebs.ru/image/11175.UK9oz0',
         '11176': 'https://allwebs.ru/image/11176.UK9n28',
         '11177': 'https://allwebs.ru/image/11177.UK92if',
-        '11170': 'https://previews.dropbox.com/p/thumb/ADSGNWXmWmjRqsrPy1xjnou74t_rczT-zU3wZr42TW10xEKTHC8mkxgHyCivl45ONoURumZ1Evb9uYwbb5y_X1GiISNgJhAh03Kywpex9cWJsVBHANkSWCv0407lLeeypaK9adaXdFUiQrukCCng49g-0NlfavhIqSpWdcJSUaaAfYR6LgVEOGqkDQBsRDe3E5N52Pq3q4YqFF4X7Phtt4eI13zNzftJZDSaneW56YJ_eAdttBryVpicmtF1SU5wHFJi1RBjKR43U3SDKeRa1kOOGRqoJ8mf7tey_RyFnIjnSPZ4X1GbiOQF3Y2UkrVODTDAzlqPva5bQxR367lIg1b6/p.png?is_prewarmed=true',
+        '11170': 'https://github.com/user-attachments/assets/2203ebce-ff45-4e84-8952-a14a351dc667',
 
     };
 
