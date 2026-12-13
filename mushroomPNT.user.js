@@ -21,7 +21,7 @@
         '11171': 'https://allwebs.ru/image/11171.UK9h5t',
         '11172': 'https://allwebs.ru/image/11172.UK9YME',
         '11173': 'https://allwebs.ru/image/11173.UK9u14',
-        '11174': 'https://allwebs.ru/image/11174.UK90to',
+        '11174': 'https://private-user-images.githubusercontent.com/59412803/740213837-c7695d0b-ae04-4cdf-818a-8d1d0116ca26.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTcxNjA3MjgsIm5iZiI6MTc5NzE2MDQyOCwicGF0aCI6Ii81OTQxMjgwMy83NDAyMTM4MzctYzc2OTVkMGItYWUwNC00Y2RmLTgxOGEtOGQxZDAxMTZjYTI2LnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjEzVDExMTM0OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWJiMjc4OTI5OWQ5NTQ0MDhhZDU4ZjM3OTg5NDNhMmI4ODhlNmU3ZWUyNThhYWQ4MzJlZDQwZjc4YjA2MjIxM2QmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.OXIJF0eaPyWSeu809w1Qov0wIe_8pNv00EZCYqc5VMo',
         '11175': 'https://allwebs.ru/image/11175.UK9oz0',
         '11176': 'https://allwebs.ru/image/11176.UK9n28',
         '11177': 'https://allwebs.ru/image/11177.UK92if',
