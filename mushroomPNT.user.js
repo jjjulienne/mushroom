@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Грибы | ПНТ
 // @namespace    http://tampermonkey.net/
-// @version      1.1
+// @version      1.2
 // @description  подстветка травящих грибов
 // @author       jj
 // @match        http*://*.catwar.net/cw3/
@@ -25,7 +25,7 @@
         '11175': 'https://allwebs.ru/image/11175.UK9oz0',
         '11176': 'https://allwebs.ru/image/11176.UK9n28',
         '11177': 'https://allwebs.ru/image/11177.UK92if',
-        '11170': 'https://allwebs.ru/image/11170.UK9dYB',
+        '11170': 'https://www.dropbox.com/scl/fi/erovz7u1jrkc80hyzgpbn/17970.png?rlkey=8eghb8pphc7cymvyh4b2oq2pc&st=zce6nwhu&dl=0',
 
     };
 
