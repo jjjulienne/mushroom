@@ -25,7 +25,7 @@
         '11175': 'https://allwebs.ru/image/11175.UK9oz0',
         '11176': 'https://allwebs.ru/image/11176.UK9n28',
         '11177': 'https://allwebs.ru/image/11177.UK92if',
-        '11170': 'https://github.com/user-attachments/assets/2203ebce-ff45-4e84-8952-a14a351dc667',
+        '11170': 'https://github-production-user-asset-6210df.s3.amazonaws.com/59412803/740211609-2203ebce-ff45-4e84-8952-a14a351dc667.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T110814Z&X-Amz-Expires=300&X-Amz-Signature=3787ce44b45216eeaf90ff22142efebdedb939e28b3eb50e494c6bb3689c7df4&X-Amz-SignedHeaders=host&response-content-type=image%2Fpng',
 
     };
 
