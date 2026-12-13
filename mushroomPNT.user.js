@@ -25,7 +25,7 @@
         '11175': 'https://allwebs.ru/image/11175.UK9oz0',
         '11176': 'https://allwebs.ru/image/11176.UK9n28',
         '11177': 'https://allwebs.ru/image/11177.UK92if',
-        '11170': 'https://github-production-user-asset-6210df.s3.amazonaws.com/59412803/740211609-2203ebce-ff45-4e84-8952-a14a351dc667.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20261213%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261213T110814Z&X-Amz-Expires=300&X-Amz-Signature=3787ce44b45216eeaf90ff22142efebdedb939e28b3eb50e494c6bb3689c7df4&X-Amz-SignedHeaders=host&response-content-type=image%2Fpng',
+        '11170': 'https://private-user-images.githubusercontent.com/59412803/740213846-d4d3804e-fe75-4e9d-8873-1441fc23be9e.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTcxNjA3MjgsIm5iZiI6MTc5NzE2MDQyOCwicGF0aCI6Ii81OTQxMjgwMy83NDAyMTM4NDYtZDRkMzgwNGUtZmU3NS00ZTlkLTg4NzMtMTQ0MWZjMjNiZTllLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTMlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjEzVDExMTM0OFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTE2Y2Q1NWI3YzRiOTFmNDE5MDE3MDAzNjQ1ODM2Mzc5ZTE2MTkzYWMxYmIxNTkzNTA0MjU2MzJmNGFiZTM4ODgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRnBuZyJ9.ACQls_1-oEPG17ZYHmSYb1VhPeFpWjdkMSnQ-uz2RYU',
 
     };
 
